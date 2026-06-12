@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Architect — an idle game of impossible sleep</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🌙</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="dream"></canvas>
+
+<header id="topbar">
+  <h1>DREAM&nbsp;ARCHITECT</h1>
+  <span id="realmChip">The Velvet Shallows</span>
+  <span class="spacer"></span>
+  <button id="surgeBtn">⚡ Lucid Surge 0%</button>
+  <button id="dawnBtn" disabled>☀ Dawn</button>
+</header>
+
+<aside id="emotionsPanel">
+  <div id="emotionRows"></div>
+  <div id="weaveHint" class="weave-hint"></div>
+  <div id="buffList"></div>
+</aside>
+
+<aside id="sidePanel">
+  <nav id="tabs">
+    <button data-tab="build" class="active">Build</button>
+    <button data-tab="insights">Insights</button>
+    <button data-tab="laws">Laws</button>
+    <button data-tab="lucidity">Lucidity</button>
+    <button data-tab="memories">Memories</button>
+    <button data-tab="settings">⚙</button>
+  </nav>
+  <div id="tabContent"></div>
+</aside>
+
+<div id="dreamersBar"></div>
+<div id="toasts"></div>
+<div id="modalRoot"></div>
+
+<script src="js/data.js"></script>
+<script src="js/game.js"></script>
+<script src="js/canvas.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
